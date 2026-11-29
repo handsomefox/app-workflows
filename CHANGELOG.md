@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+- Read `release-tag` only in a manual run. A pushed tag or a manual run that names a tag can publish. Any other event is a dry run, even if its caller passes a tag.
+- Test the packaging, verification, and release-notes steps against fixtures on every push.
+- Update cargo-audit to 0.23.0, cargo-machete to 0.10.1, zizmor to 1.33.1, rustup to 1.29.3, and the `ubuntu:22.04` image.
+
 ## 0.2.0
 
 - Run the checks inside `release.yml`, on the commit it resolved, alongside the builds. A Windows Toolkit dry run took 6 minutes instead of 8½. Each app's release caller drops its `checks` job and passes `no-default-features-lib` to `release.yml` instead.

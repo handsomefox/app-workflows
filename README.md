@@ -61,7 +61,7 @@ jobs:
   ci:
     permissions:
       contents: read
-    uses: handsomefox/app-workflows/.github/workflows/ci.yml@<commit> # v0.2.0
+    uses: handsomefox/app-workflows/.github/workflows/ci.yml@<commit> # v0.2.1
 ```
 
 `.github/workflows/release.yml` in the app:
@@ -92,7 +92,7 @@ jobs:
       attestations: write # Publish provenance for each release asset.
       contents: write # Create the GitHub release and upload assets.
       id-token: write # Request the OIDC identity used for provenance.
-    uses: handsomefox/app-workflows/.github/workflows/release.yml@<commit> # v0.2.0
+    uses: handsomefox/app-workflows/.github/workflows/release.yml@<commit> # v0.2.1
     with:
       package: toolkit-app
       bin: win-toolkit
